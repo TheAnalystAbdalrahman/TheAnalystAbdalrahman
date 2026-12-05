@@ -7,6 +7,7 @@ I like shipping complete, working products: API, database, UI and deployment.
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
+| [TranscripIt](https://github.com/TheAnalystAbdalrahman/transcripit-app) | Mobile app that turns any YouTube video into a searchable transcript synced to playback, with translation and TXT, SRT and PDF export | Expo, React Native, TypeScript, Supabase |
 | [barber-booking-pwa](https://github.com/TheAnalystAbdalrahman/barber-booking-pwa) | Phone-first booking app for a barber studio: booking wizard, loyalty stamps, live owner dashboard, 4 languages including right-to-left Arabic | TypeScript, Supabase, PWA |
 | [Convertit](https://github.com/TheAnalystAbdalrahman/Convertit) | Offline desktop file toolkit (in development) | Tauri, Rust, React |
 | [course-registration-api](https://github.com/TheAnalystAbdalrahman/course-registration-api) | Course registration REST API with prerequisite checks, seat limits and role-based access | FastAPI, PostgreSQL, Docker |
